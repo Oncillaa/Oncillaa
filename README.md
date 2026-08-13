@@ -29,7 +29,7 @@ Python разработчик. Учусь в колледже на специа�
 
 ## 📫 Связь
 
-- **Telegram** Gogoll_1
+- **Telegram:** @Gogoll_1
 - **Email:** graevartem0@gmail.com
 
 ## 🎯 Цели
