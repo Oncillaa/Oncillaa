@@ -66,9 +66,9 @@ public class AgentManager
 
 OSINT-платформа
 
-https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white
-https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white
-https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 Модульная система для сбора и корреляции данных из 30+ источников (Telegram, VK, WHOIS, DNS, утечки баз данных, форумы).
 
@@ -94,8 +94,8 @@ class OsintEngine:
 
 .NET Reverse Engineering Toolkit
 
-https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white
-https://img.shields.io/badge/dnLib-6A0DAD?style=flat&logo=.net&logoColor=white
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+![dnLib](https://img.shields.io/badge/dnLib-6A0DAD?style=flat&logo=.net&logoColor=white)
 
 Инструмент для статического и динамического анализа .NET-сборок.
 
@@ -125,8 +125,8 @@ public class AssemblyPatcher
 
 Traffic Analyzer with C2 Detection
 
-https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white
-https://img.shields.io/badge/libpcap-3D3D3D?style=flat&logo=pcap&logoColor=white
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![libpcap](https://img.shields.io/badge/libpcap-3D3D3D?style=flat&logo=pcap&logoColor=white)
 
 Высокопроизводительный сниффер с детектированием аномалий и C2-паттернов.
 
@@ -154,8 +154,8 @@ public:
 
 CVE Scanner (C#)
 
-https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white
-https://img.shields.io/badge/Nuclei-4B8BBE?style=flat&logo=nuclei&logoColor=white
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+![Nuclei](https://img.shields.io/badge/Nuclei-4B8BBE?style=flat&logo=nuclei&logoColor=white)
 
 Высокопроизводительный сканер уязвимостей с поддержкой пользовательских PoC-скриптов на Python, интеграцией с Shodan и CVE-базами.
 
@@ -186,9 +186,9 @@ public class CveScanner
 
 Web Bruteforcer Pro
 
-https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white
-https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white
-https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 
 Промышленный брутфорс с поддержкой CAPTCHA-решения (через ML-модель), ротацией прокси и обходом антибот-систем.
 
@@ -217,21 +217,21 @@ class BruteforceEngine:
 
 📊 Статистика активности
 
-https://github-readme-stats.vercel.app/api?username=Oncillaa&show_icons=true&theme=dark&count_private=true
-https://github-readme-stats.vercel.app/api/top-langs/?username=Oncillaa&layout=compact&theme=dark&langs_count=6
-https://github-readme-streak-stats.herokuapp.com/?user=Oncillaa&theme=dark
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Oncillaa&show_icons=true&theme=dark&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Oncillaa&layout=compact&theme=dark&langs_count=6)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Oncillaa&theme=dark)
 
 ---
 
 🔥 Трофеи
 
-https://github-profile-trophy.vercel.app/?username=Oncillaa&theme=onedark&no-frame=true&row=3&column=4
+![Trophies](https://github-profile-trophy.vercel.app/?username=Oncillaa&theme=onedark&no-frame=true&row=3&column=4)
 
 ---
 
 📈 График активности
 
-https://github-readme-activity-graph.vercel.app/graph?username=Oncillaa&theme=react-dark
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Oncillaa&theme=react-dark)
 
 ---
 
@@ -247,9 +247,9 @@ https://github-readme-activity-graph.vercel.app/graph?username=Oncillaa&theme=re
 
 📫 Связь
 
-https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white
-https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white
-https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Gogoll_1)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:graevartem0@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/oncillaa)
 
 ---
 
@@ -266,12 +266,12 @@ https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&log
 
 📌 Pinned-репозитории
 
-https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=c2-framework&theme=dark
-https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=osint-platform&theme=dark
-https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=reverse-toolkit&theme=dark
-https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=traffic-analyzer&theme=dark
-https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=cve-scanner-csharp&theme=dark
-https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=web-bruteforcer-pro&theme=dark
+[![C2 Framework](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=c2-framework&theme=dark)](https://github.com/Oncillaa/c2-framework)
+[![OSINT Platform](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=osint-platform&theme=dark)](https://github.com/Oncillaa/osint-platform)
+[![RE Toolkit](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=reverse-toolkit&theme=dark)](https://github.com/Oncillaa/reverse-toolkit)
+[![Traffic Analyzer](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=traffic-analyzer&theme=dark)](https://github.com/Oncillaa/traffic-analyzer)
+[![CVE Scanner](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=cve-scanner-csharp&theme=dark)](https://github.com/Oncillaa/cve-scanner-csharp)
+[![Web Bruteforcer](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=web-bruteforcer-pro&theme=dark)](https://github.com/Oncillaa/web-bruteforcer-pro)
 
 ---
 
