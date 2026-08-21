@@ -1,6 +1,6 @@
 # 👋 Привет, я Oncillaa
 
-OSINT-специалист, реверсивный инженер и C# разработчик. Специализируюсь на анализе открытых данных, обратной разработке ПО и создании инструментов для кибербезопасности. Учусь на специальности «Разработка и управление программным обеспечением».
+OSINT-специалист, реверсивный инженер и C# разработчик. Специализируюсь на анализе открытых данных, обратной разработке ПО и создании инструментов для кибербезопасности.
 
 ---
 
@@ -148,6 +148,36 @@ public:
         }
     }
 };
+```
+
+---
+
+CyberLab — Платформа обучения кибербезопасности
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+Интерактивная веб-платформа для изучения кибербезопасности в стиле TryHackMe.
+
+· 6 тематических комнат: основы ИБ, криптография, веб-уязвимости, сети, форензика, Linux
+· 30+ заданий с системой очков и рейтинга
+· Хеширование паролей (PBKDF2-SHA256), защита от SQLi и XSS
+· Адаптивный тёмный интерфейс с анимациями
+
+```python
+@app.route('/api/check_answer', methods=['POST'])
+@api_login_required
+def check_answer():
+    data = request.get_json()
+    task = find_task(data['room_id'], data['task_id'])
+    
+    if data['answer'].strip().lower() == task['answer'].lower():
+        db.mark_task_completed(current_user.id, data['room_id'], data['task_id'])
+        db.add_points(current_user.id, task['points'])
+        return jsonify({"correct": True, "message": f"Правильно! +{task['points']} очков!"})
+    return jsonify({"correct": False, "message": "Неправильный ответ"})
 ```
 
 ---
