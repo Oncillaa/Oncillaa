@@ -297,12 +297,6 @@ class BruteforceEngine:
 📌 Pinned-репозитории
 
 [![CyberLab](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=cyberlab&theme=dark)](https://github.com/Oncillaa/cyberlab)
-[![C2 Framework](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=c2-framework&theme=dark)](https://github.com/Oncillaa/c2-framework)
-[![OSINT Platform](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=osint-platform&theme=dark)](https://github.com/Oncillaa/osint-platform)
-[![RE Toolkit](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=reverse-toolkit&theme=dark)](https://github.com/Oncillaa/reverse-toolkit)
-[![Traffic Analyzer](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=traffic-analyzer&theme=dark)](https://github.com/Oncillaa/traffic-analyzer)
-[![CVE Scanner](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=cve-scanner-csharp&theme=dark)](https://github.com/Oncillaa/cve-scanner-csharp)
-[![Web Bruteforcer](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=web-bruteforcer-pro&theme=dark)](https://github.com/Oncillaa/web-bruteforcer-pro)
 
 ---
 
