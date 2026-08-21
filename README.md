@@ -247,15 +247,15 @@ class BruteforceEngine:
 
 📊 Статистика активности
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Oncillaa&show_icons=true&theme=dark&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Oncillaa&layout=compact&theme=dark&langs_count=6)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Oncillaa&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Oncillaa&show_icons=true&theme=dark&count_private=true&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Oncillaa&layout=compact&theme=dark&langs_count=6&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Oncillaa&theme=dark&hide_border=true)
 
 ---
 
 🔥 Трофеи
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Oncillaa&theme=onedark&no-frame=true&row=3&column=4)
+![Trophies](https://github-profile-trophy.vercel.app/?username=Oncillaa&theme=onedark&no-frame=true&row=2&column=3)
 
 ---
 
@@ -296,6 +296,7 @@ class BruteforceEngine:
 
 📌 Pinned-репозитории
 
+[![CyberLab](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=cyberlab&theme=dark)](https://github.com/Oncillaa/cyberlab)
 [![C2 Framework](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=c2-framework&theme=dark)](https://github.com/Oncillaa/c2-framework)
 [![OSINT Platform](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=osint-platform&theme=dark)](https://github.com/Oncillaa/osint-platform)
 [![RE Toolkit](https://github-readme-stats.vercel.app/api/pin/?username=Oncillaa&repo=reverse-toolkit&theme=dark)](https://github.com/Oncillaa/reverse-toolkit)
