@@ -247,8 +247,8 @@ class BruteforceEngine:
 
 📊 Статистика активности
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Oncillaa&show_icons=true&theme=dark&count_private=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Oncillaa&layout=compact&theme=dark&langs_count=6&hide_border=true)
+![GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Oncillaa&show_icons=true&theme=dark)
+![Top Languages](https://github-readme-stats-one-bay-87.vercel.app/api/top-langs/?username=Oncillaa&layout=compact&theme=dark)
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Oncillaa&theme=dark&hide_border=true)
 
 ---
