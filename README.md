@@ -17,6 +17,18 @@
 
 [Все репозитории →](https://github.com/Oncillaa?tab=repositories)
 
+## Developer tools / Ночная лаборатория
+
+Локальные инструменты для разработки и контроля качества. Открытый исходный код, синтетические примеры и воспроизводимые тесты.
+
+| Инструмент | Для чего |
+| :--- | :--- |
+| [ContractLens](https://github.com/Oncillaa/contractlens) | Проверка изменений OpenAPI-контрактов. |
+| [EvalLens](https://github.com/Oncillaa/evallens) | Сравнение результатов моделей и обнаружение регрессий. |
+| [TraceLens](https://github.com/Oncillaa/tracelens) | Локальный просмотр, фильтрация и маскирование логов. |
+| [ReleaseProof](https://github.com/Oncillaa/releaseproof) | Контроль хешей артефактов и метаданных ZIP. |
+| [EnvCompass](https://github.com/Oncillaa/envcompass) | Поиск несогласованности версий инструментов разработки. |
+
 ## Стек и интересы
 
 **Разработка:** C# · Rust · Python · C++ · JavaScript · SQL  
