@@ -28,6 +28,10 @@
 | [TraceLens](https://github.com/Oncillaa/tracelens) | Локальный просмотр, фильтрация и маскирование логов. |
 | [ReleaseProof](https://github.com/Oncillaa/releaseproof) | Контроль хешей артефактов и метаданных ZIP. |
 | [EnvCompass](https://github.com/Oncillaa/envcompass) | Поиск несогласованности версий инструментов разработки. |
+| [AtlasForge](https://github.com/Oncillaa/atlasforge) | Сборка и проверка атласов PNG для игр и интерфейсов. |
+| [MCP Inspector](https://github.com/Oncillaa/mcp-inspector) | Проверка совместимости офлайн-экспортов MCP-инструментов. |
+| [ContextParcel](https://github.com/Oncillaa/contextparcel) | Подготовка локальных контекстных пакетов для ИИ. |
+| [SchemaDelta](https://github.com/Oncillaa/schemadelta) | Сравнение схем SQLite без чтения пользовательских строк. |
 
 ## Стек и интересы
 
