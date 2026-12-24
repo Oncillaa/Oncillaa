@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title description">
+  <title id="title">Oncilla — разработка и исследования</title>
+  <desc id="description">Минималистичный темно-синий заголовок с тонкой технической разметкой</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#0b1018"/>
+      <stop offset="1" stop-color="#101c2d"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#7186ad" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="208" rx="9" fill="url(#background)" stroke="#27364d"/>
+  <rect x="680" y="1" width="319" height="208" rx="9" fill="url(#grid)"/>
+  <path d="M777 50l44-20 25 37 31-37 43 20v58l-74 65-69-65z" fill="#121e30" stroke="#6b91c8" stroke-opacity=".73" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M794 88l30 11 22 37 24-37 32-11M846 136l-13 12m13-12l13 12" fill="none" stroke="#8ba7ce" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M44 43h38M44 43v14M44 167h38M44 167v-14" stroke="#587fb0" stroke-width="1.5" fill="none"/>
+  <text x="66" y="112" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" letter-spacing="2.5" fill="#eef3fc">ONCILLA</text>
+  <text x="68" y="145" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.2" fill="#9eafc9">SOFTWARE · LOCAL AI · SECURITY</text>
+</svg>
