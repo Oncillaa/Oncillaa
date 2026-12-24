@@ -2,15 +2,18 @@
 
 Разрабатываю инструменты, интерфейсы и собственные приложения. Интересуюсь локальным ИИ, безопасностью приложений и обратной разработкой.
 
-## Избранные проекты
+## Последние проекты
 
 | Проект | О чём |
 | :--- | :--- |
-| [Capricorn Local AI](https://github.com/Oncillaa/capricorn-local-ai) | Кастомная сборка голосового ассистента для Windows на Rust с интеграцией локальных моделей через LM Studio. |
-| [CyberLab](https://github.com/Oncillaa/cyberlab) | Учебная веб-платформа с интерактивными заданиями, статьями и отслеживанием прогресса. |
-| [TaskFlow](https://github.com/Oncillaa/taskflow) | Система управления задачами и организации командной работы. |
-| [Steam Analyzer](https://github.com/Oncillaa/steam-analyzer) | Desktop-инструмент для визуализации игровой статистики с использованием Steam Web API. |
-| [CodeKid](https://github.com/Oncillaa/codekid) | Игровая платформа для знакомства с программированием с нуля. |
+| [Lens / Линза](https://github.com/Oncillaa/lens-android) | Android-переводчик с OCR и локальным контекстным режимом. |
+| [Колледж+](https://github.com/Oncillaa/college-plus) | Учебный органайзер: расписание, ведомости, виджеты и заметки. |
+| [Prism Companion](https://github.com/Oncillaa/prism-companion) | Мобильная панель мониторинга собственного ПК. |
+| [HomeCloud](https://github.com/Oncillaa/homecloud) | Домашний файловый обмен между Windows и Android по локальной сети. |
+
+## Ещё работы
+
+[Capricorn Local AI](https://github.com/Oncillaa/capricorn-local-ai) · [CyberLab](https://github.com/Oncillaa/cyberlab) · [TaskFlow](https://github.com/Oncillaa/taskflow) · [Steam Analyzer](https://github.com/Oncillaa/steam-analyzer) · [CodeKid](https://github.com/Oncillaa/codekid)
 
 [Все репозитории →](https://github.com/Oncillaa?tab=repositories)
 
