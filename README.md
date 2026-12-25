@@ -33,6 +33,12 @@
 | [ContextParcel](https://github.com/Oncillaa/contextparcel) | Подготовка локальных контекстных пакетов для ИИ. |
 | [SchemaDelta](https://github.com/Oncillaa/schemadelta) | Сравнение схем SQLite без чтения пользовательских строк. |
 
+### Midnight / Визуальная галерея
+
+![Девять рабочих интерфейсов Oncilla Midnight](assets/midnight-gallery.jpg)
+
+Скриншоты реальных локальных интерфейсов и HTML-отчётов, полученные на синтетических примерах. В каждом репозитории есть отдельные изображения и инструкции для воспроизведения.
+
 ## Стек и интересы
 
 **Разработка:** C# · Rust · Python · C++ · JavaScript · SQL  
