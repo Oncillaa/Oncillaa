@@ -1,16 +1,16 @@
-![Oncilla — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![Oncilla · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 Разрабатываю инструменты, интерфейсы и собственные приложения. Интересуюсь локальным ИИ, безопасностью приложений и обратной разработкой.
 
 
-## Флагманские проекты / Digital Archive
+## Флагманские проекты
 
 | Agent Desk | Motion | RepoGuard |
 | :---: | :---: | :---: |
 | [![Agent Desk](docs/brand/agent-desk.jpg)](https://github.com/Oncillaa/oncilla-agent-desk) | [![Motion](docs/brand/motion.jpg)](https://github.com/Oncillaa/oncilla-motion) | [![RepoGuard](docs/brand/repoguard.jpg)](https://github.com/Oncillaa/oncilla-repoguard) |
 | [Открыть демо](https://oncillaa.github.io/flagships/agent-desk/) | [Открыть демо](https://oncillaa.github.io/flagships/motion/) | [Открыть демо](https://oncillaa.github.io/flagships/repoguard/) |
 
-**[Вся витрина инструментов →](https://oncillaa.github.io/)** · [Мастерская приложений](https://oncillaa.github.io/apps/) · [Три флагмана](https://oncillaa.github.io/flagships/)
+**[Night Lab — все инструменты →](https://oncillaa.github.io/)** · [Мастерская приложений](https://oncillaa.github.io/apps/) · [Три флагмана](https://oncillaa.github.io/flagships/)
 
 ## Последние проекты
 
